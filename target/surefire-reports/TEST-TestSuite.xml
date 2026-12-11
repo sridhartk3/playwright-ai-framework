@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="TestSuite" time="38.704" tests="6" errors="0" skipped="0" failures="0">
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="TestSuite" time="31.873" tests="9" errors="0" skipped="0" failures="0">
   <properties>
     <property name="java.specification.version" value="21"/>
     <property name="sun.cpu.isalist" value="amd64"/>
     <property name="sun.jnu.encoding" value="Cp1252"/>
-    <property name="java.class.path" value="C:\Users\SRIDHAR-PC\eclipse-workspace\playwright-ai-framework\target\test-classes;C:\Users\SRIDHAR-PC\eclipse-workspace\playwright-ai-framework\target\classes;C:\Users\SRIDHAR-PC\.m2\repository\com\microsoft\playwright\playwright\1.48.0\playwright-1.48.0.jar;C:\Users\SRIDHAR-PC\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\SRIDHAR-PC\.m2\repository\com\microsoft\playwright\driver\1.48.0\driver-1.48.0.jar;C:\Users\SRIDHAR-PC\.m2\repository\com\microsoft\playwright\driver-bundle\1.48.0\driver-bundle-1.48.0.jar;C:\Users\SRIDHAR-PC\.m2\repository\org\testng\testng\7.10.2\testng-7.10.2.jar;C:\Users\SRIDHAR-PC\.m2\repository\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;C:\Users\SRIDHAR-PC\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\SRIDHAR-PC\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\SRIDHAR-PC\.m2\repository\com\google\code\gson\gson\2.15.0\gson-2.15.0.jar;C:\Users\SRIDHAR-PC\.m2\repository\com\google\errorprone\error_prone_annotations\2.50.0\error_prone_annotations-2.50.0.jar;"/>
+    <property name="java.class.path" value="C:\Users\SRIDHAR-PC\eclipse-workspace\playwright-ai-framework\target\test-classes;C:\Users\SRIDHAR-PC\eclipse-workspace\playwright-ai-framework\target\classes;C:\Users\SRIDHAR-PC\.m2\repository\com\microsoft\playwright\playwright\1.48.0\playwright-1.48.0.jar;C:\Users\SRIDHAR-PC\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\SRIDHAR-PC\.m2\repository\com\microsoft\playwright\driver\1.48.0\driver-1.48.0.jar;C:\Users\SRIDHAR-PC\.m2\repository\com\microsoft\playwright\driver-bundle\1.48.0\driver-bundle-1.48.0.jar;C:\Users\SRIDHAR-PC\.m2\repository\org\testng\testng\7.10.2\testng-7.10.2.jar;C:\Users\SRIDHAR-PC\.m2\repository\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;C:\Users\SRIDHAR-PC\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\SRIDHAR-PC\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\SRIDHAR-PC\.m2\repository\com\google\code\gson\gson\2.15.0\gson-2.15.0.jar;C:\Users\SRIDHAR-PC\.m2\repository\com\google\errorprone\error_prone_annotations\2.50.0\error_prone_annotations-2.50.0.jar;C:\Users\SRIDHAR-PC\.m2\repository\io\rest-assured\rest-assured\6.3.0\rest-assured-6.3.0.jar;C:\Users\SRIDHAR-PC\.m2\repository\org\apache\httpcomponents\httpclient\4.5.14\httpclient-4.5.14.jar;C:\Users\SRIDHAR-PC\.m2\repository\org\apache\httpcomponents\httpcore\4.4.16\httpcore-4.4.16.jar;C:\Users\SRIDHAR-PC\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;C:\Users\SRIDHAR-PC\.m2\repository\commons-codec\commons-codec\1.11\commons-codec-1.11.jar;C:\Users\SRIDHAR-PC\.m2\repository\org\apache\httpcomponents\httpmime\4.5.14\httpmime-4.5.14.jar;C:\Users\SRIDHAR-PC\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;C:\Users\SRIDHAR-PC\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar;C:\Users\SRIDHAR-PC\.m2\repository\io\rest-assured\json-path\6.3.0\json-path-6.3.0.jar;C:\Users\SRIDHAR-PC\.m2\repository\org\apache\groovy\groovy-json\5.0.8\groovy-json-5.0.8.jar;C:\Users\SRIDHAR-PC\.m2\repository\org\apache\groovy\groovy\5.0.8\groovy-5.0.8.jar;C:\Users\SRIDHAR-PC\.m2\repository\io\rest-assured\rest-assured-common\6.3.0\rest-assured-common-6.3.0.jar;C:\Users\SRIDHAR-PC\.m2\repository\io\rest-assured\xml-path\6.3.0\xml-path-6.3.0.jar;C:\Users\SRIDHAR-PC\.m2\repository\org\apache\groovy\groovy-xml\5.0.8\groovy-xml-5.0.8.jar;C:\Users\SRIDHAR-PC\.m2\repository\org\apache\commons\commons-lang3\3.21.0\commons-lang3-3.21.0.jar;"/>
     <property name="java.vm.vendor" value="Oracle Corporation"/>
     <property name="sun.arch.data.model" value="64"/>
     <property name="user.variant" value=""/>
@@ -15,9 +15,9 @@
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="user.country" value="IN"/>
     <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-21\bin"/>
-    <property name="sun.java.command" value="C:\Users\SRIDHAR-PC\AppData\Local\Temp\surefire4506497540146700335\surefirebooter-20261211132443611_3.jar C:\Users\SRIDHAR-PC\AppData\Local\Temp\surefire4506497540146700335 2026-12-11T13-24-43_381-jvmRun1 surefire-20261211132443611_1tmp surefire_0-20261211132443611_2tmp"/>
+    <property name="sun.java.command" value="C:\Users\SRIDHAR-PC\AppData\Local\Temp\surefire5789391239933118748\surefirebooter-20261211163702627_3.jar C:\Users\SRIDHAR-PC\AppData\Local\Temp\surefire5789391239933118748 2026-12-11T16-37-02_372-jvmRun1 surefire-20261211163702627_1tmp surefire_0-20261211163702627_2tmp"/>
     <property name="jdk.debug" value="release"/>
-    <property name="surefire.test.class.path" value="C:\Users\SRIDHAR-PC\eclipse-workspace\playwright-ai-framework\target\test-classes;C:\Users\SRIDHAR-PC\eclipse-workspace\playwright-ai-framework\target\classes;C:\Users\SRIDHAR-PC\.m2\repository\com\microsoft\playwright\playwright\1.48.0\playwright-1.48.0.jar;C:\Users\SRIDHAR-PC\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\SRIDHAR-PC\.m2\repository\com\microsoft\playwright\driver\1.48.0\driver-1.48.0.jar;C:\Users\SRIDHAR-PC\.m2\repository\com\microsoft\playwright\driver-bundle\1.48.0\driver-bundle-1.48.0.jar;C:\Users\SRIDHAR-PC\.m2\repository\org\testng\testng\7.10.2\testng-7.10.2.jar;C:\Users\SRIDHAR-PC\.m2\repository\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;C:\Users\SRIDHAR-PC\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\SRIDHAR-PC\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\SRIDHAR-PC\.m2\repository\com\google\code\gson\gson\2.15.0\gson-2.15.0.jar;C:\Users\SRIDHAR-PC\.m2\repository\com\google\errorprone\error_prone_annotations\2.50.0\error_prone_annotations-2.50.0.jar;"/>
+    <property name="surefire.test.class.path" value="C:\Users\SRIDHAR-PC\eclipse-workspace\playwright-ai-framework\target\test-classes;C:\Users\SRIDHAR-PC\eclipse-workspace\playwright-ai-framework\target\classes;C:\Users\SRIDHAR-PC\.m2\repository\com\microsoft\playwright\playwright\1.48.0\playwright-1.48.0.jar;C:\Users\SRIDHAR-PC\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\SRIDHAR-PC\.m2\repository\com\microsoft\playwright\driver\1.48.0\driver-1.48.0.jar;C:\Users\SRIDHAR-PC\.m2\repository\com\microsoft\playwright\driver-bundle\1.48.0\driver-bundle-1.48.0.jar;C:\Users\SRIDHAR-PC\.m2\repository\org\testng\testng\7.10.2\testng-7.10.2.jar;C:\Users\SRIDHAR-PC\.m2\repository\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;C:\Users\SRIDHAR-PC\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\SRIDHAR-PC\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\SRIDHAR-PC\.m2\repository\com\google\code\gson\gson\2.15.0\gson-2.15.0.jar;C:\Users\SRIDHAR-PC\.m2\repository\com\google\errorprone\error_prone_annotations\2.50.0\error_prone_annotations-2.50.0.jar;C:\Users\SRIDHAR-PC\.m2\repository\io\rest-assured\rest-assured\6.3.0\rest-assured-6.3.0.jar;C:\Users\SRIDHAR-PC\.m2\repository\org\apache\httpcomponents\httpclient\4.5.14\httpclient-4.5.14.jar;C:\Users\SRIDHAR-PC\.m2\repository\org\apache\httpcomponents\httpcore\4.4.16\httpcore-4.4.16.jar;C:\Users\SRIDHAR-PC\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;C:\Users\SRIDHAR-PC\.m2\repository\commons-codec\commons-codec\1.11\commons-codec-1.11.jar;C:\Users\SRIDHAR-PC\.m2\repository\org\apache\httpcomponents\httpmime\4.5.14\httpmime-4.5.14.jar;C:\Users\SRIDHAR-PC\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;C:\Users\SRIDHAR-PC\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar;C:\Users\SRIDHAR-PC\.m2\repository\io\rest-assured\json-path\6.3.0\json-path-6.3.0.jar;C:\Users\SRIDHAR-PC\.m2\repository\org\apache\groovy\groovy-json\5.0.8\groovy-json-5.0.8.jar;C:\Users\SRIDHAR-PC\.m2\repository\org\apache\groovy\groovy\5.0.8\groovy-5.0.8.jar;C:\Users\SRIDHAR-PC\.m2\repository\io\rest-assured\rest-assured-common\6.3.0\rest-assured-common-6.3.0.jar;C:\Users\SRIDHAR-PC\.m2\repository\io\rest-assured\xml-path\6.3.0\xml-path-6.3.0.jar;C:\Users\SRIDHAR-PC\.m2\repository\org\apache\groovy\groovy-xml\5.0.8\groovy-xml-5.0.8.jar;C:\Users\SRIDHAR-PC\.m2\repository\org\apache\commons\commons-lang3\3.21.0\commons-lang3-3.21.0.jar;"/>
     <property name="sun.cpu.endian" value="little"/>
     <property name="user.home" value="C:\Users\SRIDHAR-PC"/>
     <property name="user.language" value="en"/>
@@ -31,7 +31,7 @@
     <property name="line.separator" value="&#10;"/>
     <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
     <property name="java.specification.name" value="Java Platform API Specification"/>
-    <property name="surefire.real.class.path" value="C:\Users\SRIDHAR-PC\AppData\Local\Temp\surefire4506497540146700335\surefirebooter-20261211132443611_3.jar"/>
+    <property name="surefire.real.class.path" value="C:\Users\SRIDHAR-PC\AppData\Local\Temp\surefire5789391239933118748\surefirebooter-20261211163702627_3.jar"/>
     <property name="user.script" value=""/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
     <property name="java.runtime.version" value="21.0.8+12-LTS-250"/>
@@ -59,15 +59,18 @@
     <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
     <property name="java.class.version" value="65.0"/>
   </properties>
-  <testcase name="invalidPassword" classname="FirstTest" time="4.02">
+  <testcase name="loginTest[LoginData@4837f33](1)" classname="FirstTest" time="4.999">
     <system-err><![CDATA[SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
 SLF4J: Defaulting to no-operation (NOP) logger implementation
 SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
 ]]></system-err>
   </testcase>
-  <testcase name="invalidUsername" classname="FirstTest" time="3.551"/>
-  <testcase name="loginTest[LoginData@3b5b3ded](1)" classname="FirstTest" time="5.212"/>
-  <testcase name="loginTest[LoginData@782b6d7b](2)" classname="FirstTest" time="7.653"/>
-  <testcase name="loginTest[LoginData@31b66542](3)" classname="FirstTest" time="11.116"/>
-  <testcase name="validLogin" classname="FirstTest" time="3.521"/>
+  <testcase name="loginTest[LoginData@7902b2d7](2)" classname="FirstTest" time="5.025"/>
+  <testcase name="loginTest[LoginData@eb72b04](3)" classname="FirstTest" time="5.482"/>
+  <testcase name="invalidPassword" classname="FirstTest" time="7.058"/>
+  <testcase name="invalidUsername" classname="FirstTest" time="7.409"/>
+  <testcase name="validLogin" classname="FirstTest" time="2.3"/>
+  <testcase name="createPost" classname="ApiTest" time="1.715"/>
+  <testcase name="getPost" classname="ApiTest" time="0.005"/>
+  <testcase name="postNotFound" classname="ApiTest" time="0.09"/>
 </testsuite>
