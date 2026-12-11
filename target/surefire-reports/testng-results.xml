@@ -1,116 +1,138 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="9" passed="9" failed="0" skipped="0">
+<testng-results ignored="0" total="13" passed="13" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-12-11T16:37:03 IST" name="Suite" finished-at="2026-12-11T16:37:34 IST" duration-ms="31116">
+  <suite started-at="2026-12-11T20:50:54 IST" name="Suite" finished-at="2026-12-11T20:51:32 IST" duration-ms="37349">
     <groups>
     </groups>
-    <test started-at="2026-12-11T16:37:03 IST" name="Test" finished-at="2026-12-11T16:37:34 IST" duration-ms="31116">
+    <test started-at="2026-12-11T20:50:54 IST" name="Test" finished-at="2026-12-11T20:51:32 IST" duration-ms="37349">
+      <class name="AuthApiTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:AuthApiTest@74e52303]" started-at="2026-12-11T20:51:29 IST" name="setUp" finished-at="2026-12-11T20:51:29 IST" duration-ms="52" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="basicAuthInvalid()[pri:0, instance:AuthApiTest@74e52303]" started-at="2026-12-11T20:51:29 IST" name="basicAuthInvalid" finished-at="2026-12-11T20:51:31 IST" duration-ms="1426" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- basicAuthInvalid -->
+        <test-method signature="basicAuthValid()[pri:0, instance:AuthApiTest@74e52303]" started-at="2026-12-11T20:51:30 IST" name="basicAuthValid" finished-at="2026-12-11T20:51:31 IST" duration-ms="1391" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- basicAuthValid -->
+        <test-method signature="bearerToken()[pri:0, instance:AuthApiTest@74e52303]" started-at="2026-12-11T20:51:31 IST" name="bearerToken" finished-at="2026-12-11T20:51:32 IST" duration-ms="773" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bearerToken -->
+        <test-method signature="customHeaderIsSent()[pri:0, instance:AuthApiTest@74e52303]" started-at="2026-12-11T20:51:31 IST" name="customHeaderIsSent" finished-at="2026-12-11T20:51:32 IST" duration-ms="841" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- customHeaderIsSent -->
+      </class> <!-- AuthApiTest -->
       <class name="FirstTest">
-        <test-method is-config="true" signature="setUp()[pri:0, instance:FirstTest@31c88ec8]" started-at="2026-12-11T16:37:03 IST" name="setUp" finished-at="2026-12-11T16:37:18 IST" duration-ms="15209" status="PASS">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:FirstTest@28eaa59a]" started-at="2026-12-11T20:50:55 IST" name="setUp" finished-at="2026-12-11T20:51:12 IST" duration-ms="17218" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method is-config="true" signature="setUp()[pri:0, instance:FirstTest@31c88ec8]" started-at="2026-12-11T16:37:03 IST" name="setUp" finished-at="2026-12-11T16:37:18 IST" duration-ms="15095" status="PASS">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:FirstTest@28eaa59a]" started-at="2026-12-11T20:50:55 IST" name="setUp" finished-at="2026-12-11T20:51:12 IST" duration-ms="17220" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method is-config="true" signature="setUp()[pri:0, instance:FirstTest@31c88ec8]" started-at="2026-12-11T16:37:03 IST" name="setUp" finished-at="2026-12-11T16:37:18 IST" duration-ms="14640" status="PASS">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:FirstTest@28eaa59a]" started-at="2026-12-11T20:50:55 IST" name="setUp" finished-at="2026-12-11T20:51:13 IST" duration-ms="17852" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method is-config="true" signature="setUp()[pri:0, instance:FirstTest@31c88ec8]" started-at="2026-12-11T16:37:03 IST" name="setUp" finished-at="2026-12-11T16:37:17 IST" duration-ms="14181" status="PASS">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:FirstTest@28eaa59a]" started-at="2026-12-11T20:50:55 IST" name="setUp" finished-at="2026-12-11T20:51:12 IST" duration-ms="16989" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method is-config="true" signature="setUp()[pri:0, instance:FirstTest@31c88ec8]" started-at="2026-12-11T16:37:03 IST" name="setUp" finished-at="2026-12-11T16:37:18 IST" duration-ms="14454" status="PASS">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:FirstTest@28eaa59a]" started-at="2026-12-11T20:50:55 IST" name="setUp" finished-at="2026-12-11T20:51:11 IST" duration-ms="16307" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="loginTest(LoginData)[pri:0, instance:FirstTest@31c88ec8]" started-at="2026-12-11T16:37:17 IST" name="loginTest" data-provider="logins" finished-at="2026-12-11T16:37:23 IST" duration-ms="5890" status="PASS">
+        <test-method signature="loginTest(LoginData)[pri:0, instance:FirstTest@28eaa59a]" started-at="2026-12-11T20:51:11 IST" name="loginTest" data-provider="logins" finished-at="2026-12-11T20:51:21 IST" duration-ms="9591" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[LoginData@4837f33]]>
+                <![CDATA[LoginData@3b1bf862]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- loginTest -->
-        <test-method signature="loginTest(LoginData)[pri:0, instance:FirstTest@31c88ec8]" started-at="2026-12-11T16:37:18 IST" name="loginTest" data-provider="logins" finished-at="2026-12-11T16:37:23 IST" duration-ms="5665" status="PASS">
+        <test-method signature="loginTest(LoginData)[pri:0, instance:FirstTest@28eaa59a]" started-at="2026-12-11T20:51:12 IST" name="loginTest" data-provider="logins" finished-at="2026-12-11T20:51:20 IST" duration-ms="8264" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[LoginData@7902b2d7]]>
+                <![CDATA[LoginData@1dda8891]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- loginTest -->
-        <test-method signature="loginTest(LoginData)[pri:0, instance:FirstTest@31c88ec8]" started-at="2026-12-11T16:37:18 IST" name="loginTest" data-provider="logins" finished-at="2026-12-11T16:37:24 IST" duration-ms="5906" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[LoginData@eb72b04]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- loginTest -->
-        <test-method signature="invalidUsername()[pri:0, instance:FirstTest@31c88ec8]" started-at="2026-12-11T16:37:18 IST" name="invalidUsername" finished-at="2026-12-11T16:37:26 IST" duration-ms="7525" status="PASS">
+        <test-method signature="invalidUsername()[pri:0, instance:FirstTest@28eaa59a]" started-at="2026-12-11T20:51:12 IST" name="invalidUsername" finished-at="2026-12-11T20:51:17 IST" duration-ms="5251" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- invalidUsername -->
-        <test-method signature="invalidPassword()[pri:0, instance:FirstTest@31c88ec8]" started-at="2026-12-11T16:37:18 IST" name="invalidPassword" finished-at="2026-12-11T16:37:25 IST" duration-ms="7061" status="PASS">
+        <test-method signature="invalidPassword()[pri:0, instance:FirstTest@28eaa59a]" started-at="2026-12-11T20:51:12 IST" name="invalidPassword" finished-at="2026-12-11T20:51:18 IST" duration-ms="6485" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- invalidPassword -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:FirstTest@31c88ec8]" started-at="2026-12-11T16:37:23 IST" name="tearDown" finished-at="2026-12-11T16:37:28 IST" duration-ms="4359" status="PASS">
+        <test-method signature="loginTest(LoginData)[pri:0, instance:FirstTest@28eaa59a]" started-at="2026-12-11T20:51:13 IST" name="loginTest" data-provider="logins" finished-at="2026-12-11T20:51:19 IST" duration-ms="6828" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[LoginData@55cf356]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:FirstTest@28eaa59a]" started-at="2026-12-11T20:51:17 IST" name="tearDown" finished-at="2026-12-11T20:51:24 IST" duration-ms="6577" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:FirstTest@31c88ec8]" started-at="2026-12-11T16:37:23 IST" name="tearDown" finished-at="2026-12-11T16:37:27 IST" duration-ms="3952" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:FirstTest@28eaa59a]" started-at="2026-12-11T20:51:18 IST" name="tearDown" finished-at="2026-12-11T20:51:22 IST" duration-ms="3569" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:FirstTest@31c88ec8]" started-at="2026-12-11T16:37:24 IST" name="tearDown" finished-at="2026-12-11T16:37:28 IST" duration-ms="3973" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:FirstTest@28eaa59a]" started-at="2026-12-11T20:51:19 IST" name="tearDown" finished-at="2026-12-11T20:51:25 IST" duration-ms="5759" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:FirstTest@31c88ec8]" started-at="2026-12-11T16:37:25 IST" name="tearDown" finished-at="2026-12-11T16:37:27 IST" duration-ms="1954" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:FirstTest@28eaa59a]" started-at="2026-12-11T20:51:20 IST" name="tearDown" finished-at="2026-12-11T20:51:25 IST" duration-ms="5006" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:FirstTest@31c88ec8]" started-at="2026-12-11T16:37:26 IST" name="tearDown" finished-at="2026-12-11T16:37:27 IST" duration-ms="1351" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:FirstTest@28eaa59a]" started-at="2026-12-11T20:51:21 IST" name="tearDown" finished-at="2026-12-11T20:51:23 IST" duration-ms="2354" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setUp()[pri:0, instance:FirstTest@31c88ec8]" started-at="2026-12-11T16:37:27 IST" name="setUp" finished-at="2026-12-11T16:37:30 IST" duration-ms="2460" status="PASS">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:FirstTest@28eaa59a]" started-at="2026-12-11T20:51:22 IST" name="setUp" finished-at="2026-12-11T20:51:25 IST" duration-ms="2902" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="validLogin()[pri:0, instance:FirstTest@31c88ec8]" started-at="2026-12-11T16:37:30 IST" name="validLogin" finished-at="2026-12-11T16:37:34 IST" duration-ms="4017" status="PASS">
+        <test-method signature="validLogin()[pri:0, instance:FirstTest@28eaa59a]" started-at="2026-12-11T20:51:25 IST" name="validLogin" finished-at="2026-12-11T20:51:29 IST" duration-ms="4657" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- validLogin -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:FirstTest@31c88ec8]" started-at="2026-12-11T16:37:34 IST" name="tearDown" finished-at="2026-12-11T16:37:34 IST" duration-ms="577" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:FirstTest@28eaa59a]" started-at="2026-12-11T20:51:29 IST" name="tearDown" finished-at="2026-12-11T20:51:32 IST" duration-ms="2054" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
       </class> <!-- FirstTest -->
       <class name="ApiTest">
-        <test-method signature="createPost()[pri:0, instance:ApiTest@32eff876]" started-at="2026-12-11T16:37:27 IST" name="createPost" finished-at="2026-12-11T16:37:31 IST" duration-ms="3940" status="PASS">
+        <test-method signature="createPost()[pri:0, instance:ApiTest@158da8e]" started-at="2026-12-11T20:51:24 IST" name="createPost" finished-at="2026-12-11T20:51:29 IST" duration-ms="5762" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- createPost -->
-        <test-method signature="getPost()[pri:0, instance:ApiTest@32eff876]" started-at="2026-12-11T16:37:28 IST" name="getPost" finished-at="2026-12-11T16:37:31 IST" duration-ms="3498" status="PASS">
+        <test-method signature="getPost()[pri:0, instance:ApiTest@158da8e]" started-at="2026-12-11T20:51:25 IST" name="getPost" finished-at="2026-12-11T20:51:29 IST" duration-ms="4229" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- getPost -->
-        <test-method signature="postNotFound()[pri:0, instance:ApiTest@32eff876]" started-at="2026-12-11T16:37:31 IST" name="postNotFound" finished-at="2026-12-11T16:37:31 IST" duration-ms="90" status="PASS">
+        <test-method signature="postNotFound()[pri:0, instance:ApiTest@158da8e]" started-at="2026-12-11T20:51:29 IST" name="postNotFound" finished-at="2026-12-11T20:51:30 IST" duration-ms="149" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- postNotFound -->

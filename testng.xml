@@ -5,6 +5,7 @@
     <classes>
       <class name="FirstTest"/>
       <class name="ApiTest"/>
+      <class name="AuthApiTest"></class>
     
     </classes>
   </test> <!-- Test -->
