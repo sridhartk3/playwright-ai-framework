@@ -1,0 +1,5 @@
+[
+  {"name": "valid", "user": "tomsmith", "password": "SuperSecretPassword!", "expected": "You logged into a secure area!"},
+  {"name": "wrongPassword", "user": "tomsmith", "password": "Wrong123", "expected": "Your password is invalid!"},
+  {"name": "wrongUser", "user": "nobody", "password": "SuperSecretPassword!", "expected": "Your username is invalid!"}
+]
