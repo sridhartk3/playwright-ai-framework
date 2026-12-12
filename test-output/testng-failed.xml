@@ -5,8 +5,7 @@
     <classes>
       <class name="ApiTest">
         <methods>
-          <include name="createPost"/>
-          <include name="getPost"/>
+          <include name="postMatchesSchema"/>
         </methods>
       </class> <!-- ApiTest -->
     </classes>

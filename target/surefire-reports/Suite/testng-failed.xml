@@ -5,17 +5,9 @@
     <classes>
       <class name="ApiTest">
         <methods>
-          <include name="createPost"/>
-          <include name="getPost"/>
+          <include name="postMatchesSchema"/>
         </methods>
       </class> <!-- ApiTest -->
-      <class name="FirstTest">
-        <methods>
-          <include name="loginTest" invocation-numbers="2"/>
-          <include name="tearDown"/>
-          <include name="setUp"/>
-        </methods>
-      </class> <!-- FirstTest -->
     </classes>
   </test> <!-- Test(failed) -->
 </suite> <!-- Failed suite [Suite] -->
