@@ -16,8 +16,9 @@ public class BaseTest {
     @BeforeMethod
     public void setUp() {
         pw.set(Playwright.create());
+        boolean headless = !"false".equals(System.getProperty("headless"));
         br.set(pw.get().chromium().launch(
-            new BrowserType.LaunchOptions().setHeadless(false)));
+            new BrowserType.LaunchOptions().setHeadless(headless)));
         ctx.set(br.get().newContext());
         pg.set(ctx.get().newPage());
   
@@ -26,9 +27,9 @@ public class BaseTest {
 
     @AfterMethod(alwaysRun = true)
     public void tearDown() {
-        ctx.get().close();
-        br.get().close();
-        pw.get().close();
+        if (ctx.get() != null) ctx.get().close();
+        if (br.get() != null) br.get().close();
+        if (pw.get() != null) pw.get().close();
         pg.remove(); ctx.remove(); br.remove(); pw.remove();
     }
 }
