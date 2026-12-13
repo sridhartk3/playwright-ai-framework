@@ -34,3 +34,4 @@ testng.xml              Suite and parallel settings
 ## Results
 
 6 tests ran in about 30 seconds in parallel, compared with about 41 seconds in a single thread.
+![Allure report](docs/allure-overview.png)
