@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="TestSuite" time="38.515" tests="16" errors="0" skipped="0" failures="0">
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="TestSuite" time="43.816" tests="18" errors="0" skipped="0" failures="0">
   <properties>
     <property name="java.specification.version" value="21"/>
     <property name="sun.cpu.isalist" value="amd64"/>
@@ -15,7 +15,7 @@
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="user.country" value="IN"/>
     <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-21\bin"/>
-    <property name="sun.java.command" value="C:\Users\SRIDHAR-PC\AppData\Local\Temp\surefire17320868024671813322\surefirebooter-20261213002330284_3.jar C:\Users\SRIDHAR-PC\AppData\Local\Temp\surefire17320868024671813322 2026-12-13T00-23-30_114-jvmRun1 surefire-20261213002330284_1tmp surefire_0-20261213002330284_2tmp"/>
+    <property name="sun.java.command" value="C:\Users\SRIDHAR-PC\AppData\Local\Temp\surefire1092680997531551969\surefirebooter-20261213200827868_3.jar C:\Users\SRIDHAR-PC\AppData\Local\Temp\surefire1092680997531551969 2026-12-13T20-08-27_611-jvmRun1 surefire-20261213200827868_1tmp surefire_0-20261213200827868_2tmp"/>
     <property name="jdk.debug" value="release"/>
     <property name="surefire.test.class.path" value="C:\Users\SRIDHAR-PC\eclipse-workspace\playwright-ai-framework\target\test-classes;C:\Users\SRIDHAR-PC\eclipse-workspace\playwright-ai-framework\target\classes;C:\Users\SRIDHAR-PC\.m2\repository\com\microsoft\playwright\playwright\1.48.0\playwright-1.48.0.jar;C:\Users\SRIDHAR-PC\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\SRIDHAR-PC\.m2\repository\com\microsoft\playwright\driver\1.48.0\driver-1.48.0.jar;C:\Users\SRIDHAR-PC\.m2\repository\com\microsoft\playwright\driver-bundle\1.48.0\driver-bundle-1.48.0.jar;C:\Users\SRIDHAR-PC\.m2\repository\org\testng\testng\7.10.2\testng-7.10.2.jar;C:\Users\SRIDHAR-PC\.m2\repository\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;C:\Users\SRIDHAR-PC\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\SRIDHAR-PC\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\SRIDHAR-PC\.m2\repository\com\google\code\gson\gson\2.15.0\gson-2.15.0.jar;C:\Users\SRIDHAR-PC\.m2\repository\com\google\errorprone\error_prone_annotations\2.50.0\error_prone_annotations-2.50.0.jar;C:\Users\SRIDHAR-PC\.m2\repository\io\rest-assured\rest-assured\6.3.0\rest-assured-6.3.0.jar;C:\Users\SRIDHAR-PC\.m2\repository\org\apache\httpcomponents\httpclient\4.5.14\httpclient-4.5.14.jar;C:\Users\SRIDHAR-PC\.m2\repository\org\apache\httpcomponents\httpcore\4.4.16\httpcore-4.4.16.jar;C:\Users\SRIDHAR-PC\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;C:\Users\SRIDHAR-PC\.m2\repository\commons-codec\commons-codec\1.11\commons-codec-1.11.jar;C:\Users\SRIDHAR-PC\.m2\repository\org\apache\httpcomponents\httpmime\4.5.14\httpmime-4.5.14.jar;C:\Users\SRIDHAR-PC\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;C:\Users\SRIDHAR-PC\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar;C:\Users\SRIDHAR-PC\.m2\repository\io\rest-assured\json-path\6.3.0\json-path-6.3.0.jar;C:\Users\SRIDHAR-PC\.m2\repository\org\apache\groovy\groovy-json\5.0.8\groovy-json-5.0.8.jar;C:\Users\SRIDHAR-PC\.m2\repository\org\apache\groovy\groovy\5.0.8\groovy-5.0.8.jar;C:\Users\SRIDHAR-PC\.m2\repository\io\rest-assured\rest-assured-common\6.3.0\rest-assured-common-6.3.0.jar;C:\Users\SRIDHAR-PC\.m2\repository\io\rest-assured\xml-path\6.3.0\xml-path-6.3.0.jar;C:\Users\SRIDHAR-PC\.m2\repository\org\apache\groovy\groovy-xml\5.0.8\groovy-xml-5.0.8.jar;C:\Users\SRIDHAR-PC\.m2\repository\org\apache\commons\commons-lang3\3.21.0\commons-lang3-3.21.0.jar;C:\Users\SRIDHAR-PC\.m2\repository\io\rest-assured\json-schema-validator\6.3.0\json-schema-validator-6.3.0.jar;C:\Users\SRIDHAR-PC\.m2\repository\com\networknt\json-schema-validator\2.0.8\json-schema-validator-2.0.8.jar;C:\Users\SRIDHAR-PC\.m2\repository\com\ethlo\time\itu\1.14.0\itu-1.14.0.jar;C:\Users\SRIDHAR-PC\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.22.1\jackson-databind-2.22.1.jar;C:\Users\SRIDHAR-PC\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.22\jackson-annotations-2.22.jar;C:\Users\SRIDHAR-PC\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.22.1\jackson-core-2.22.1.jar;C:\Users\SRIDHAR-PC\.m2\repository\com\google\guava\guava\33.7.2-jre\guava-33.7.2-jre.jar;C:\Users\SRIDHAR-PC\.m2\repository\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar;C:\Users\SRIDHAR-PC\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\SRIDHAR-PC\.m2\repository\org\jspecify\jspecify\1.0.1\jspecify-1.0.1.jar;C:\Users\SRIDHAR-PC\.m2\repository\com\google\j2objc\j2objc-annotations\3.1\j2objc-annotations-3.1.jar;C:\Users\SRIDHAR-PC\.m2\repository\com\github\java-json-tools\json-schema-validator\2.2.14\json-schema-validator-2.2.14.jar;C:\Users\SRIDHAR-PC\.m2\repository\com\github\java-json-tools\jackson-coreutils-equivalence\1.0\jackson-coreutils-equivalence-1.0.jar;C:\Users\SRIDHAR-PC\.m2\repository\com\github\java-json-tools\jackson-coreutils\2.0\jackson-coreutils-2.0.jar;C:\Users\SRIDHAR-PC\.m2\repository\com\github\java-json-tools\msg-simple\1.2\msg-simple-1.2.jar;C:\Users\SRIDHAR-PC\.m2\repository\com\github\java-json-tools\btf\1.3\btf-1.3.jar;C:\Users\SRIDHAR-PC\.m2\repository\com\github\java-json-tools\json-schema-core\1.2.14\json-schema-core-1.2.14.jar;C:\Users\SRIDHAR-PC\.m2\repository\com\github\java-json-tools\uri-template\0.10\uri-template-0.10.jar;C:\Users\SRIDHAR-PC\.m2\repository\org\mozilla\rhino\1.7.7.2\rhino-1.7.7.2.jar;C:\Users\SRIDHAR-PC\.m2\repository\com\sun\mail\mailapi\1.6.2\mailapi-1.6.2.jar;C:\Users\SRIDHAR-PC\.m2\repository\joda-time\joda-time\2.10.5\joda-time-2.10.5.jar;C:\Users\SRIDHAR-PC\.m2\repository\com\googlecode\libphonenumber\libphonenumber\8.11.1\libphonenumber-8.11.1.jar;C:\Users\SRIDHAR-PC\.m2\repository\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;C:\Users\SRIDHAR-PC\.m2\repository\net\sf\jopt-simple\jopt-simple\5.0.4\jopt-simple-5.0.4.jar;"/>
     <property name="sun.cpu.endian" value="little"/>
@@ -31,7 +31,7 @@
     <property name="line.separator" value="&#10;"/>
     <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
     <property name="java.specification.name" value="Java Platform API Specification"/>
-    <property name="surefire.real.class.path" value="C:\Users\SRIDHAR-PC\AppData\Local\Temp\surefire17320868024671813322\surefirebooter-20261213002330284_3.jar"/>
+    <property name="surefire.real.class.path" value="C:\Users\SRIDHAR-PC\AppData\Local\Temp\surefire1092680997531551969\surefirebooter-20261213200827868_3.jar"/>
     <property name="user.script" value=""/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
     <property name="java.runtime.version" value="21.0.8+12-LTS-250"/>
@@ -59,31 +59,33 @@
     <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
     <property name="java.class.version" value="65.0"/>
   </properties>
-  <testcase name="loginTest[LoginData@5cec1e44](1)" classname="FirstTest" time="6.429">
+  <testcase name="loginTest[LoginData@18dc13bb](1)" classname="FirstTest" time="6.861">
     <system-err><![CDATA[SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
 SLF4J: Defaulting to no-operation (NOP) logger implementation
 SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
 ]]></system-err>
   </testcase>
-  <testcase name="loginTest[LoginData@dc262c2](2)" classname="FirstTest" time="6.535"/>
-  <testcase name="invalidPassword" classname="FirstTest" time="7.546"/>
-  <testcase name="invalidUsername" classname="FirstTest" time="9.518"/>
-  <testcase name="loginTest[LoginData@27ae9bde](3)" classname="FirstTest" time="9.984"/>
-  <testcase name="validLogin" classname="FirstTest" time="0.171"/>
-  <testcase name="filterByUser" classname="ApiTest" time="2.941"/>
-  <testcase name="createPost" classname="ApiTest" time="2.941"/>
-  <testcase name="getPost" classname="ApiTest" time="0.305">
+  <testcase name="invalidUsername" classname="FirstTest" time="7.323"/>
+  <testcase name="loginTest[LoginData@6d6ff66f](2)" classname="FirstTest" time="8.07"/>
+  <testcase name="invalidPassword" classname="FirstTest" time="8.625"/>
+  <testcase name="loginTest[LoginData@2003189a](3)" classname="FirstTest" time="9.768"/>
+  <testcase name="validLogin" classname="FirstTest" time="0.036"/>
+  <testcase name="createPost" classname="ApiTest" time="2.936"/>
+  <testcase name="filterByUser" classname="ApiTest" time="0.148"/>
+  <testcase name="getPost" classname="ApiTest" time="0.034">
     <system-out><![CDATA[null
 ]]></system-out>
   </testcase>
-  <testcase name="listHasExpectedShape" classname="ApiTest" time="0.157">
+  <testcase name="listHasExpectedShape" classname="ApiTest" time="0.507">
     <system-out><![CDATA[file:/C:/Users/SRIDHAR-PC/eclipse-workspace/playwright-ai-framework/target/test-classes/post-schema.json
 ]]></system-out>
   </testcase>
-  <testcase name="postNotFound" classname="ApiTest" time="0.079"/>
-  <testcase name="postMatchesSchema" classname="ApiTest" time="0.192"/>
-  <testcase name="basicAuthInvalid" classname="AuthApiTest" time="1.189"/>
-  <testcase name="bearerToken" classname="AuthApiTest" time="0.614"/>
-  <testcase name="basicAuthValid" classname="AuthApiTest" time="0.638"/>
-  <testcase name="customHeaderIsSent" classname="AuthApiTest" time="0.796"/>
+  <testcase name="postNotFound" classname="ApiTest" time="0.068"/>
+  <testcase name="postMatchesSchema" classname="ApiTest" time="0.218"/>
+  <testcase name="bearerToken" classname="AuthApiTest" time="0.807"/>
+  <testcase name="basicAuthInvalid" classname="AuthApiTest" time="0.033"/>
+  <testcase name="basicAuthValid" classname="AuthApiTest" time="0.128"/>
+  <testcase name="customHeaderIsSent" classname="AuthApiTest" time="0.856"/>
+  <testcase name="secureAreaBlockedWithoutLogin" classname="HybridFlowTest" time="3.482"/>
+  <testcase name="loginViaApiThenOpenSecurePage" classname="HybridFlowTest" time="4.413"/>
 </testsuite>
