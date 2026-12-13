@@ -1,6 +1,7 @@
+
 # Playwright with Java
 
-A UI test automation framework built with Playwright, Java and TestNG. It tests the login flow of a practice website.
+A test automation framework built with Playwright, RestAssured, Java and TestNG. It covers UI, API, authentication and hybrid API+UI flows against practice sites.
 
 ## Features
 
@@ -9,10 +10,15 @@ A UI test automation framework built with Playwright, Java and TestNG. It tests 
 - Soft assertions and Playwright auto-retrying assertions
 - Retry analyzer for flaky tests
 - Parallel execution with `ThreadLocal` browser contexts
+- API tests with RestAssured: GET, POST, auth, request specs, JSON schema validation
+- Hybrid tests: log in through the API, then verify in the browser
+- Allure reporting
+
+
 
 ## Tech stack
 
-Java 17, Playwright, TestNG, Maven, Gson
+Java 17, Playwright, RestAssured, TestNG, Maven, Gson, Allure.
 
 ## How to run
 
@@ -33,5 +39,5 @@ testng.xml              Suite and parallel settings
 
 ## Results
 
-6 tests ran in about 30 seconds in parallel, compared with about 41 seconds in a single thread.
+18 tests ran in about 30 seconds in parallel, compared with about 41 seconds in a single thread.
 ![Allure report](docs/allure-overview.png)
