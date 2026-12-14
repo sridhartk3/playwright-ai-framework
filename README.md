@@ -1,4 +1,6 @@
 
+![tests](https://github.com/sridhartk3/playwright-ai-framework/actions/workflows/tests.yml/badge.svg)
+
 # Playwright with Java
 
 A test automation framework built with Playwright, RestAssured, Java and TestNG. It covers UI, API, authentication and hybrid API+UI flows against practice sites.

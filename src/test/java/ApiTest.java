@@ -49,8 +49,7 @@ public class ApiTest {
 
     @Test
     public void listHasExpectedShape() {
-    	System.out.println(Thread.currentThread().getContextClassLoader()
-    		    .getResource("schemas/post-schema.json"));
+    
         given().baseUri(BASE)
         .when().get("/posts")
         .then().statusCode(200)
