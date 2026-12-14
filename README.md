@@ -1,4 +1,10 @@
 
+
+
+
+
+
+
 ![tests](https://github.com/sridhartk3/playwright-ai-framework/actions/workflows/tests.yml/badge.svg)
 
 # Playwright with Java
@@ -43,3 +49,6 @@ testng.xml              Suite and parallel settings
 
 18 tests ran in about 30 seconds in parallel, compared with about 41 seconds in a single thread.
 ![Allure report](docs/allure-overview.png)
+
+## Demo
+https://github.com/user-attachments/assets/de88a7a2-f714-4456-9aba-72bf678649e0
