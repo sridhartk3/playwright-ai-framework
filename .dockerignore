@@ -1,0 +1,9 @@
+target/
+.git/
+.allure/
+allure-results/
+test-output/
+.settings/
+.classpath
+.project
+*.mp4

@@ -29,3 +29,14 @@ jobs:
         with:
           name: allure-results
           path: target/allure-results
+
+  docker:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build image
+        run: docker build -t playwright-tests .
+
+      - name: Run tests in container
+        run: docker run --rm --ipc=host playwright-tests
