@@ -1,0 +1,13 @@
+FROM maven:3.9-eclipse-temurin-17-noble
+WORKDIR /app
+
+# Cache dependencies
+COPY pom.xml .
+RUN mvn -B -q dependency:resolve
+
+# Install the browsers and their system libraries
+RUN mvn -B exec:java -e -D exec.mainClass=com.microsoft.playwright.CLI -D exec.args="install --with-deps"
+
+# Copy the project and run the tests (headless by default)
+COPY . .
+CMD ["mvn", "-B", "clean", "test"]

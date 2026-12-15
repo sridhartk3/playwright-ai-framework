@@ -7,6 +7,7 @@
       <class name="ApiTest"/>
       <class name="AuthApiTest"></class>
       <class name="HybridFlowTest"/>
+      <class name="AiDraftedLoginTest"/>
     
     </classes>
   </test> <!-- Test -->

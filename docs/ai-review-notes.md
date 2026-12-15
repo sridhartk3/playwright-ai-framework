@@ -1,0 +1,2 @@
+Deleted, with reasons: TC3 (duplicate of TC2), TC5 (kept in reserve, same pattern as TC4), TC6 (same result as TC4), TC7 and TC8 (invented). Write those one-line reasons in your notes, since they show your judgement.
+the two edge cases the AI missed. Try spaces around the username, and the password in the wrong capital letters, then note the exact messages you see.
