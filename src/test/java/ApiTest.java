@@ -39,9 +39,7 @@ public class ApiTest {
 
     @Test
     public void postMatchesSchema() {
-    	System.out.println(Thread.currentThread().getContextClassLoader()
-    		    .getResource("./post-schema.json"));
-        given().baseUri(BASE)
+    	given().baseUri(BASE)
         .when().get("/posts/1")
         .then().statusCode(200)
             .body(matchesJsonSchemaInClasspath("./post-schema.json"));
