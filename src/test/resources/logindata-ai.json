@@ -1,0 +1,13 @@
+[
+  {"name": "leadingSpaceUser", "user": " tomsmith", "password": "SuperSecretPassword!", "expected": "Your username is invalid!"},
+  {"name": "trailingSpaceUser", "user": "tomsmith ", "password": "SuperSecretPassword!", "expected": "Your username is invalid!"},
+  {"name": "upperCaseUser", "user": "TOMSMITH", "password": "SuperSecretPassword!", "expected": "Your username is invalid!"},
+  {"name": "mixedCaseUser", "user": "TomSmith", "password": "SuperSecretPassword!", "expected": "Your username is invalid!"},
+  {"name": "longUser", "user": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", "password": "SuperSecretPassword!", "expected": "Your username is invalid!"},
+  {"name": "kannadaUser", "user": "ಶ್ರೀಧರ್", "password": "SuperSecretPassword!", "expected": "Your username is invalid!"},
+  {"name": "emojiUser", "user": "tom😀smith", "password": "SuperSecretPassword!", "expected": "Your username is invalid!"},
+  {"name": "scriptTagUser", "user": "<script>alert(1)</script>", "password": "SuperSecretPassword!", "expected": "Your username is invalid!"},
+  {"name": "specialCharPassword", "user": "tomsmith", "password": "P@ss!#$%^&*()", "expected": "Your password is invalid!"},
+    {"name": "longUser", "user": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", "password": "SuperSecretPassword!", "expected": "Your username is invalid!"},
+  {"name": "spacesOnlyPassword", "user": "tomsmith", "password": "   ", "expected": "Your password is invalid!"}
+]

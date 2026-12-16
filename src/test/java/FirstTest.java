@@ -59,4 +59,18 @@ public class FirstTest extends BaseTest {
         assertThat(page().locator("#flash")).containsText("Your username is invalid!");
     }
     
+    @DataProvider(name = "aiLogins", parallel = true)
+    public Object[][] aiLogins() throws Exception {
+        return DataReader.loginData("/logindata-ai.json");
+    }
+
+    @Test(dataProvider = "aiLogins")
+    public void aiDataLoginTest(LoginData d) {
+        LoginPage login = new LoginPage(page());
+        login.open();
+        login.login(d.user, d.password);
+        Assert.assertTrue(login.message().contains(d.expected),
+            d.name + " -> " + login.message());
+    }
+    
 }
