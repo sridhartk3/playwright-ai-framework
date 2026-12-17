@@ -15,7 +15,10 @@ public class LoginPage {
     }
 
     public void login(String user, String password) {
-        if (user != null) page.locator("#username").fill(user);
+    	if (user != null) {
+    	    SmartLocator.find(page, "username",
+    	        "#username", "input[name='username']", "input[type='text']").fill(user);
+    	}
         page.getByLabel("Password").fill(password);
         page.getByRole(AriaRole.BUTTON,
             new Page.GetByRoleOptions().setName("Login")).click();
