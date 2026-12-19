@@ -9,6 +9,7 @@
       <class name="HybridFlowTest"/>
       <class name="AiDraftedLoginTest"/>
       <class name="PetstoreApiTest"/>
+      <class name="DropdownTest"/>
     
     </classes>
   </test> <!-- Test -->
