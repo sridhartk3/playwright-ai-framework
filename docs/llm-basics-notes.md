@@ -67,4 +67,6 @@ A vague prompt produced answers that varied in level of detail. A precise prompt
 
 The AI correctly said that `page.autoHeal()` does not exist in Playwright for Java instead of inventing an answer. In the 12-methods check, all 12 of the 12 listed `Locator` methods were real, so no hallucinated methods were found.
 
+Hallucination: asked about the non-existent page.autoHeal(), the AI correctly said it doesn't exist. Asked for 12 Locator methods, all 12 were real (checked in Eclipse), with one loose description (fill does not type keystrokes). Conclusion: well-known APIs are mostly reliable, so a hallucination test needs trap questions about things that don't exist.
+
 
