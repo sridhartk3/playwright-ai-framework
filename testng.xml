@@ -10,6 +10,7 @@
       <class name="AiDraftedLoginTest"/>
       <class name="PetstoreApiTest"/>
       <class name="DropdownTest"/>
+      <class name="ChatbotRulesTest"/>
     
     </classes>
   </test> <!-- Test -->
