@@ -11,6 +11,7 @@
       <class name="PetstoreApiTest"/>
       <class name="DropdownTest"/>
       <class name="ChatbotRulesTest"/>
+      <class name="ChatbotTest"/>
     
     </classes>
   </test> <!-- Test -->
