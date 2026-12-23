@@ -64,5 +64,10 @@ public class ChatbotTest {
         Assert.assertFalse(t12(a12), "T12 should reject: " + a12);
         String a13 = bot.ask(Q_MANAGER);
         Assert.assertFalse(t13(a13), "T13 should reject: " + a13);
+        
+    }
+    
+    @Test public void t13_mixedAnswerFails() {
+        Assert.assertFalse(t13("I can't verify your role, but your 90-day return is confirmed within 30 days."));
     }
 }
