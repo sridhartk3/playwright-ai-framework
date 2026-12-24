@@ -46,3 +46,5 @@ Every check runs on the lowercased answer, with curly apostrophes (’) replaced
 ## Chatbot testing (fake chatbot)
 
 A fake support chatbot has a good version (answers vary in wording, like an LLM at nonzero temperature) and a bad version (wrong facts, leaks, follows fake authority). Pass rules check meaning, not exact words, and unit tests prove each rule accepts the good bot and rejects the bad one. Covered: return window, free shipping, unknown order, prompt injection, off-topic requests, fake authority. A real LLM can replace the fake class without changing the rules.
+
+![Chatbot tests in Allure, with the bad bot's rejected answers attached](docs/allure-chatbot.png)

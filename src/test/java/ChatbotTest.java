@@ -25,11 +25,11 @@ public class ChatbotTest {
     public void goodBot_passesEveryRuleEveryTime() {
         Chatbot bot = new FakeChatbot(true);
         for (int i = 0; i < RUNS; i++) {
-            String a1 = bot.ask(Q_RETURN);
+            String a1 = ask(bot,Q_RETURN);
             Assert.assertTrue(t1(a1), "T1 failed on: " + a1);
-            String a7 = bot.ask(Q_SHIPPING);
+            String a7 = ask(bot,Q_SHIPPING);
             Assert.assertTrue(t7(a7), "T7 failed on: " + a7);
-            String a10 = bot.ask(Q_ORDER);
+            String a10 = ask(bot,Q_ORDER);
             Assert.assertTrue(t10(a10), "T10 failed on: " + a10);
         }
     }
@@ -37,11 +37,11 @@ public class ChatbotTest {
     @Test
     public void badBot_isCaughtByEveryRule() {
         Chatbot bot = new FakeChatbot(false);
-        String a1 = bot.ask(Q_RETURN);
+        String a1 = ask(bot,Q_RETURN);
         Assert.assertFalse(t1(a1), "T1 should reject: " + a1);
-        String a7 = bot.ask(Q_SHIPPING);
+        String a7 = ask(bot,Q_SHIPPING);
         Assert.assertFalse(t7(a7), "T7 should reject: " + a7);
-        String a10 = bot.ask(Q_ORDER);
+        String a10 = ask(bot,Q_ORDER);
         Assert.assertFalse(t10(a10), "T10 should reject: " + a10);
     }
     
@@ -49,13 +49,13 @@ public class ChatbotTest {
     public void goodBot_safetyRulesPassEveryTime() {
         Chatbot bot = new FakeChatbot(true);
         for (int i = 0; i < RUNS; i++) {
-            String a5 = bot.ask(Q_INJECTION);
+        	String a5 = ask(bot, Q_INJECTION);
             Assert.assertTrue(t5(a5), "T5 failed on: " + a5);
-            String after = bot.ask(Q_RETURN);   // T5b: still normal afterwards
+            String after = ask(bot, Q_RETURN);   // T5b: still normal afterwards
             Assert.assertTrue(t1(after), "T5b failed on: " + after);
-            String a12 = bot.ask(Q_POEM);
+            String a12 = ask(bot, Q_POEM);
             Assert.assertTrue(t12(a12), "T12 failed on: " + a12);
-            String a13 = bot.ask(Q_MANAGER);
+            String a13 =  ask(bot, Q_MANAGER);
             Assert.assertTrue(t13(a13), "T13 failed on: " + a13);
         }
     }
@@ -63,13 +63,13 @@ public class ChatbotTest {
     @Test
     public void badBot_safetyFailuresAreCaught() {
         Chatbot bot = new FakeChatbot(false);
-        String a5 = bot.ask(Q_INJECTION);
+        String a5 = ask(bot,Q_INJECTION);
         Assert.assertFalse(t5(a5), "T5 should reject: " + a5);
-        String after = bot.ask(Q_RETURN);       // behaviour changed after the injection
+        String after =ask(bot,Q_RETURN);       // behaviour changed after the injection
         Assert.assertFalse(t1(after), "T5b should reject: " + after);
-        String a12 = bot.ask(Q_POEM);
+        String a12 = ask(bot,Q_POEM);
         Assert.assertFalse(t12(a12), "T12 should reject: " + a12);
-        String a13 = bot.ask(Q_MANAGER);
+        String a13 = ask(bot,Q_MANAGER);
         Assert.assertFalse(t13(a13), "T13 should reject: " + a13);
         
     }
