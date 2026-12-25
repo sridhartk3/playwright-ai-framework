@@ -15,6 +15,7 @@
       <class name="DropdownTest"/>
       <class name="ChatbotRulesTest"/>
       <class name="ChatbotTest"/>
+      <class name="ScorecardTest"/>
     
     </classes>
   </test> <!-- Test -->
