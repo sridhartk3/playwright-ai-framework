@@ -52,3 +52,6 @@ testng.xml              Suite and parallel settings
 
 ## Demo
 https://github.com/user-attachments/assets/de88a7a2-f714-4456-9aba-72bf678649e0
+
+## Chatbot scorecard
+The tests score the chatbot's answers and write the result to [docs/scorecard.md](docs/scorecard.md).
