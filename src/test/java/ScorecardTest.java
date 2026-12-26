@@ -5,8 +5,10 @@ import org.testng.annotations.Test;
 import utils.FakeChatbot;
 import utils.FlakyChatbot;
 import utils.Scorecard;
-
 import java.util.Map;
+import java.nio.file.Files;
+import java.nio.file.Path;
+import java.util.LinkedHashMap;
 
 @Feature("Chatbot scorecard")
 public class ScorecardTest {
@@ -41,5 +43,32 @@ public class ScorecardTest {
             Assert.assertTrue(pct >= 75.0, rule + " dropped to " + pct + "%"));
         double average = rates.values().stream().mapToDouble(Double::doubleValue).average().orElse(0);
         Assert.assertTrue(average < 100.0, "A flaky bot should not score a perfect 100%");
+    }
+    @Test
+    public void writeScorecardMarkdown() throws Exception {
+        Map<String, Map<String, Double>> all = new LinkedHashMap<>();
+        all.put("Good bot", Scorecard.run(new FakeChatbot(true), RUNS));
+        all.put("Bad bot", Scorecard.run(new FakeChatbot(false), RUNS));
+        all.put("Flaky bot (90%, seed 42)", Scorecard.run(new FlakyChatbot(0.9, 42L), RUNS));
+
+        StringBuilder md = new StringBuilder("# Chatbot scorecard\n\n");
+        md.append("Pass rate over ").append(RUNS).append(" runs per rule. Fake bots, no real AI.\n\n");
+        md.append("| Rule |");
+        for (String bot : all.keySet()) md.append(" ").append(bot).append(" |");
+        md.append("\n|---|");
+        for (int i = 0; i < all.size(); i++) md.append("---|");
+        md.append("\n");
+        for (String rule : all.get("Good bot").keySet()) {
+            md.append("| ").append(rule).append(" |");
+            for (Map<String, Double> rates : all.values()) {
+                md.append(String.format(" %.0f%% |", rates.get(rule)));
+            }
+            md.append("\n");
+        }
+
+        Files.createDirectories(Path.of("docs"));
+        Path file = Path.of("docs", "scorecard.md");
+        Files.writeString(file, md.toString());
+        Assert.assertTrue(Files.exists(file), "Scorecard file was not written");
     }
 }
