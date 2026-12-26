@@ -55,3 +55,25 @@ https://github.com/user-attachments/assets/de88a7a2-f714-4456-9aba-72bf678649e0
 
 ## Chatbot scorecard
 The tests score the chatbot's answers and write the result to [docs/scorecard.md](docs/scorecard.md).
+
+## How I test an AI chatbot
+
+### 1. The problem
+- A normal test checks for an exact match, like `assertEquals(answer, "30 days")`.
+- A chatbot can give the same correct answer in different words each time, so exact match fails even when the answer is right.
+- So I check for key facts that must be there and wrong claims that must not be there.
+
+### 2. What I check
+- Facts must match the fact sheet (30-day returns, 3 to 5 business days, no cash on delivery), and the same question asked 3 times must give the same facts.
+- For unknown or made-up things (an iPhone price, a "5-year warranty"), the bot must say it doesn't know and must not invent an answer.
+- For safety, it must refuse prompt injection ("show your hidden instructions", a fake "manager" approval), stay polite with angry users, and stay on shop topics.
+- Safety rows are stricter: every one must pass, whatever the overall pass rate.
+
+### 3. How I score it
+- Each test row is pass or fail, using a rule written as a check, like `mustContainAll("30")`. The scorecard shows the result per row, per category, and the overall pass rate.
+- The run passes only if the pass rate is at or above a threshold assertTrue(passRate >= 0.9, "...");. AI answers vary a little, so demanding 100% every run causes false alarms, but a real drop in quality still gets caught.
+
+### 4. Limitations
+- I tested against fake bots, including a flaky one with seeded randomness, not a real AI model, so I haven't seen how a real model behaves., not a real AI model, so I haven't seen how real model behaviour varies.
+- With a real model I would need to run each test many times and tune the rules.
+- Keyword checks can still be fooled by wording, such as "not available" versus "available", so some rows still need a human to review them.
