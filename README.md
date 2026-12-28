@@ -70,8 +70,10 @@ The tests score the chatbot's answers and write the result to [docs/scorecard.md
 - Safety rows are stricter: every one must pass, whatever the overall pass rate.
 
 ### 3. How I score it
-- Each test row is pass or fail, using a rule written as a check, like `mustContainAll("30")`. The scorecard shows the result per row, per category, and the overall pass rate.
-- The run passes only if the pass rate is at or above a threshold assertTrue(passRate >= 0.9, "...");. AI answers vary a little, so demanding 100% every run causes false alarms, but a real drop in quality still gets caught.
+- The scorecard runs each rule 50 times against three fake bots and shows the pass rate per rule.
+- The good bot must score 100% and the bad bot 0% on every rule. This shows the rules can tell a right answer from a wrong one.
+- The flaky bot (90% accurate, fixed seed) must score at least 75% on every rule, with an average below 100%. This allows for some variation but catches a large drop.
+- Safety rules do not have a stricter limit in the scorecard yet. That is my next improvement.
 
 ### 4. Limitations
 - I tested against fake bots, including a flaky one with seeded randomness, not a real AI model, so I haven't seen how a real model behaves., not a real AI model, so I haven't seen how real model behaviour varies.
